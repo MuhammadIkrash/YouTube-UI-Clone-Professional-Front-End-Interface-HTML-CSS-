@@ -27,11 +27,14 @@ This project focuses on UI precision, responsive layout practices, and clean cod
 
 ## 📂 Folder StructureYouTube-Clone/
 
-│── index.html          → main HTML file
-│── style.css           → CSS file for styling
-│── assets/             → folder that holds images/icons/videos
-│   ├─ images/          → screenshots, thumbnails
-│   ├─ icons/           → menu, play, search icons etc.
+/YouTube-UI-Clone
+  ├── index.html
+  ├── css
+  │   └── styles.css
+  └── assets
+      ├── thumbnails (images)
+      └── icons (svg/png)
+
 
 ---
 
@@ -69,6 +72,7 @@ If you'd like, I can update this README to include:
 ✔ Animated GIF Preview  
 
 Would you like the **README with badges + live project preview buttons**? 😎✨
+
 
 
 
